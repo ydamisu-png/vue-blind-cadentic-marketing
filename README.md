@@ -1,6 +1,8 @@
-﻿# cadentic-marketing-site
+﻿# vue-blind-cadentic-marketing
 
-# cadentic
+> **Originally:** `vue_blind`
+
+
 
 ## Project setup
 ```
@@ -29,4 +31,5 @@ npm run lint
 
 ### Customize configuration
 See [Configuration Reference](https://cli.vuejs.org/config/).
+
 
